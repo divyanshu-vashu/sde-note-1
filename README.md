@@ -37,19 +37,16 @@ The documentation is organized into the following topics:
 
 Feel free to browse through the directories to explore specific topics. Each directory contains detailed markdown notes, code examples, and practical implementations.
 
-## Contributing & Community
+## Attribution & Acknowledgements
 
-**Backend from First Principles** is created and maintained by **[@DsThakurRawat](https://github.com/DsThakurRawat)** as an open engineering reference for everyone.
+All credit for **Backend from First Principles** belongs to the original author, **[@DsThakurRawat](https://github.com/DsThakurRawat)**.
 
-Contributions are warmly welcomed! You can help by:
-- Adding code implementations in other languages (Rust, Java, C++, TypeScript, etc.)
-- Improving explanations, adding architectural diagrams, or clarifying edge cases
-- Fixing typos, broken links, or syntax issues
+This repository is maintained as a personal clone and reference backup in case the original repository is ever removed or unavailable. 
 
-Feel free to open an **[Issue](https://github.com/DsThakurRawat/Backend-from-first-Principle/issues)** or submit a **[Pull Request](https://github.com/DsThakurRawat/Backend-from-first-Principle/pulls)**!
+A huge thank you to **@DsThakurRawat** for creating and sharing this invaluable resource with the engineering community. Please support and star the original project on **[GitHub](https://github.com/DsThakurRawat/Backend-from-first-Principle)**!
 
 ---
 
 *"Learn the fundamentals, and the frameworks become obvious."*
 
-Curated with dedication by [@DsThakurRawat](https://github.com/DsThakurRawat)
+Original work by [@DsThakurRawat](https://github.com/DsThakurRawat) • Cloned for reference & study.
